@@ -1,6 +1,6 @@
 name: Docs
 
-# The Starlight site in docs/ (max-models starlight-theme): run the examples and write the API
+# The Starlight site in docs/ (max-models maxpages): run the examples and write the API
 # page (docs/generate.jl), build, smoke test, and deploy to GitHub Pages on a push to main.
 # GitHub Pages must deploy from GitHub Actions (Settings -> Pages -> Source).
 
