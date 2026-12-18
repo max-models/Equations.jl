@@ -1,5 +1,5 @@
 # Generate the example gallery and the API reference of the Equations.jl site, in the format of
-# the max-models starlight-theme (the same components as its `starlight-gallery` tool):
+# the max-models maxpages (the same components as its `starlight-gallery` tool):
 #
 #     src/content/docs/examples/index.mdx       grid of cards, one per example
 #     src/content/docs/examples/<slug>.mdx      code and output of one example
@@ -31,7 +31,7 @@ const REPO = dirname(DOCS)
 const SOURCE = joinpath(REPO, "examples")
 const CONTENT = joinpath(DOCS, "src", "content", "docs")
 const PUBLIC = joinpath(DOCS, "public", "examples")
-const PACKAGE = "@max-models/starlight-theme"
+const PACKAGE = "@max-models/maxpages"
 
 # --- MDX helpers ---------------------------------------------------------------------------------
 

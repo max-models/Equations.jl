@@ -222,7 +222,7 @@ The `Lean` workflow builds theorems generated from the examples (`lean/`) agains
 
 The site at <https://max-models.github.io/Equations.jl/> has a guide, a gallery of
 [examples](examples/) run at build time, and the API reference. It is built with the shared
-[max-models starlight-theme](https://github.com/max-models/starlight-theme); see
+[max-models maxpages](https://github.com/max-models/maxpages); see
 [Building the docs](https://max-models.github.io/Equations.jl/development/docs/) to preview it
 locally or add an example.
 
